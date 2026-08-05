@@ -20,8 +20,9 @@ Analysis of NHS England A&E waiting times data across 5 months
 - Data storytelling for non-technical stakeholders
 
 ### Dashboard Preview
-See `NHS_AE_Page1_Overview.png` and `NHS_AE_Page2_Trusts.png` for the full Power BI dashboard.
+![NHS A&E Dashboard - Overview](NHS_AE_Page1_Overview.png)
 
+![NHS A&E Dashboard - Trust Performance](NHS_AE_Page2_Trusts.png)
 ### Data Source
 NHS England A&E Waiting Times and Activity Statistics
 https://www.england.nhs.uk/statistics/statistical-work-areas/ae-waiting-times-and-activity/
