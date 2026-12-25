@@ -10,6 +10,7 @@ Analysis of NHS England A&E waiting times data across 5 months
 - **Problem:** each raw monthly CSV includes a total row alongside the individual provider rows. Summing the files as they are would double-count attendances.
 - **Fix:** filtered out rows where the Period column contains "Total" in Power Query, before building the PivotTables and dashboard.
 - **Check:** row count went from 991 to 986, which is one total row removed for each of the 5 files.
+- **Safeguard:** the folder query only loads files whose names start with `Monthly-AE`, so stray exports are left out of the totals.
 
 ### Key Findings
 - National 4-hour performance ranged from **73.0%** (January 2025) to **74.6%** (June 2024) — consistently below the NHS 95% target throughout the period
